@@ -11,6 +11,7 @@ DB_CONFIG = {
 
 
 def run_migrations():
+    global conn
     conn_str = f"DRIVER={{ODBC Driver 17 for SQL Server}};SERVER={DB_CONFIG['server']};DATABASE={DB_CONFIG['database']};UID={DB_CONFIG['user']};PWD={DB_CONFIG['password']}"
 
     try:
